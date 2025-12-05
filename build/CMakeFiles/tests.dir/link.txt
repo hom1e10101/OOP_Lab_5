@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/tests.dir/tests/test_stack.cpp.o CMakeFiles/tests.dir/src/allocator.cpp.o -o tests  -lgtest_main -lgtest liballocator.a 
